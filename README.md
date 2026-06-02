@@ -74,11 +74,4 @@ print(df.groupby(df['pickup_datetime'].dt.date)['trip_id'].nunique().head())
 - Place cleaned CSV/Parquet outputs in `DATASET/cleaned/` for dashboard ingestion.
 - Export static dashboard images or interactive embeds to `DASHBOARD/`.
 
-## Next Steps I can take
-
-- Generate a Jupyter notebook with data cleaning and EDA for the Uber dataset.
-- Produce a cleaned sample (CSV or Parquet) from a provided raw file in `DATASET/`.
-- Scaffold a Looker Studio / Power BI CSV export ready for dashboard import.
-
-Tell me which next step you'd like me to do, and if you want the notebook or cleaned sample, point me to the filename in `DATASET/`.
 
